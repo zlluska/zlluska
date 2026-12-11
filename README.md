@@ -49,7 +49,7 @@ Sou estudante de **Ciência da Computação na UFAPE** e certificado **AWS Cloud
 ### ⚡ Últimas Atualizações Automatizadas
 
 <!-- START_RECENT_REPOS -->
-- 🔄 **[`mr-wick-os`](https://github.com/zlluska/mr-wick-os)** (`TypeScript`) — *Sistema integrado de gestao empresarial, metricas e alfaiataria (MR. WICK OS) com Next.js, Prisma, PostgreSQL e PWA.* *(último push: `2026-12-10`)*
+- 🔄 **[`mr-wick-os`](https://github.com/zlluska/mr-wick-os)** (`TypeScript`) — *Sistema integrado de gestao empresarial, metricas e alfaiataria (MR. WICK OS) com Next.js, Prisma, PostgreSQL e PWA.* *(último push: `2026-12-11`)*
 - 🔄 **[`jogo-da-velha-minimax`](https://github.com/zlluska/jogo-da-velha-minimax)** (`Python`) — *Implementação dos algoritmos Minimax (Jogo da Velha invencível) e Backtracking (menor caminho em labirinto) em Python.* *(último push: `2026-11-11`)*
 - 🔄 **[`analisador-feedback-clientes`](https://github.com/zlluska/analisador-feedback-clientes)** (`Python`) — *Analisador Inteligente de Feedback de Clientes com classificação de sentimento, categoria e prioridade via OpenAI API.* *(último push: `2026-11-11`)*
 - 🔄 **[`springLAB07`](https://github.com/zlluska/springLAB07)** (`Java`) — *Sistema de Controle de Ponto Eletrônico e Banco de Horas em Java 21, Spring Boot, PostgreSQL e Docker.* *(último push: `2026-11-11`)*
